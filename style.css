@@ -1,12 +1,13 @@
 :root {
-  --background: #111117;
-  --text: #ffffff;
-  --chrome: #f9d054;
-  --ie: #2676d3;
-  --firefox: #ed5e27;
-  --safari: #44aae4;
-  --opera: #ec564c;
-  --android: #abc549;
+  --background: rgba(17, 17, 23, 1);
+  --text: rgba(255, 255, 255, 1);
+  --chrome: rgba(249, 208, 84, 1);
+  --edge: rgba(43, 149, 236, 1);
+  --firefox: rgba(255, 113, 57, 1);
+  --safari: rgba(192, 164, 105, 1);
+  --samsung-internet: rgba(108, 130, 255, 1);
+  --opera: rgba(255, 27, 45, 1);
+  --android: rgba(171, 197, 73, 1);
 }
 
 * {
@@ -17,8 +18,97 @@
 
 body {
   font-family: "Space Grotesk", sans-serif;
-  font-optical-sizing: auto;
+  font-size: 18px;
   line-height: 1.5;
   background-color: var(--background);
   color: var(--text);
+}
+
+svg {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  max-width: 620px;
+  max-height: 620px;
+}
+
+header {
+  position: fixed;
+  top: 48px;
+  left: 48px;
+  max-width: 300px;
+
+  h1 {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 16px;
+  }
+}
+
+
+div.month {
+  position: fixed;
+  top: 48px;
+  right: 48px;
+}
+
+a.restart {
+  position: fixed;
+  bottom: 48px;
+  right: 48px;
+  padding: 8px 16px;
+  border: 1px solid var(--text);
+  border-radius: 4px;
+  text-align: center;
+  max-width: 120px;
+  color: var(--text);
+  text-decoration: none;
+
+  &:hover {
+    background-color: var(--text);
+    color: var(--background);
+  }
+}
+
+footer {
+  position: fixed;
+  bottom: 48px;
+  left: 48px;
+
+  span {
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+    border-radius: 6px;
+    margin: 0 5px 0 0;
+  }
+
+  .chrome span {
+    background-color: var(--chrome);
+  }
+
+  .edge span {
+    background-color: var(--edge);
+  }
+
+  .firefox span {
+    background-color: var(--firefox);
+  }
+
+  .safari span {
+    background-color: var(--safari);
+  }
+
+  .samsung-internet span {
+    background-color: var(--samsung-internet);
+  }
+
+  .opera span {
+    background-color: var(--opera);
+  }
+
+  .android span {
+    background-color: var(--android);
+  }
 }
