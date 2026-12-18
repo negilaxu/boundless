@@ -38,9 +38,26 @@ const updateGraph = function () {
     .attr("d", arcGenerator)
     .style("fill", (d, i) => {
       return colors[i];
+    })
+    .each(function (d, i) {
+      this.savedValue = d;
     });
 
-  paths.attr("d", arcGenerator);
+  paths
+    .transition()
+    .duration(1000)
+    .ease(d3.easeLinear)
+    .attrTween("d", function (d, i) {
+      const startValue = this.savedValue;
+      const endValue = d;
+      const curve = d3.interpolate(startValue, endValue);
+
+      this.savedValue = d;
+
+      return function (t) {
+        return arcGenerator(curve(t));
+      };
+    });
 };
 
 let loop = null;
