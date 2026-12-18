@@ -1,4 +1,5 @@
 let data = [
+  // Chrome, Safari, Firefox, Opera, Samsung Internet, Edge, Android
   [49.82, 13.61, 7.78, 5.72, 3.09, 0, 3.78],
   [49.93, 13.34, 7.57, 5.35, 3.08, 0, 3.56],
   [50.59, 13.7, 7.14, 5.08, 3.03, 0, 3.4],
