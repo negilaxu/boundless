@@ -1,0 +1,24 @@
+:root {
+  --background: #111117;
+  --text: #ffffff;
+  --chrome: #f9d054;
+  --ie: #2676d3;
+  --firefox: #ed5e27;
+  --safari: #44aae4;
+  --opera: #ec564c;
+  --android: #abc549;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Space Grotesk", sans-serif;
+  font-optical-sizing: auto;
+  line-height: 1.5;
+  background-color: var(--background);
+  color: var(--text);
+}
