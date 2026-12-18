@@ -27,8 +27,11 @@ const updateGraph = function () {
 
   const arcData = pieGenerator(data[monthIndex]);
 
-  const arcGenerator = d3.arc().innerRadius(200).outerRadius(300);
-  // .cornerRadius(20); // it makes arc more interesting
+  const arcGenerator = d3
+    .arc()
+    .innerRadius(200)
+    .outerRadius(300)
+    .cornerRadius(20);
 
   const paths = pieGroup.selectAll("path").data(arcData);
 
